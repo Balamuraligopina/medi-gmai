@@ -1,0 +1,6 @@
+{
+  "case_id": "patient_101",
+  "expected_diagnosis": "Pneumonia",
+  "expected_summary": "The patient's history of smoking combined with symptoms of cough, fever, and shortness of breath points to an acute respiratory infection. The chest X-ray shows opacities in the lower left lung, which is a key indicator for pneumonia.",
+  "justification_keywords": ["smoking history", "fever", "cough", "shortness of breath", "crackles", "opacities in lower left lung"]
+}

@@ -1,0 +1,48 @@
+/medi-gmai/
+├── data/
+│   ├── raw/
+│   │   ├── images/
+│   │   ├── text/
+│   ├── processed/
+│   │   ├── images_preprocessed/
+│   │   ├── text_preprocessed/
+│   ├── sample_data/
+│   │   ├── patient_101/
+│   │   │   ├── clinical_notes.txt
+│   │   │   └── chest_xray.png
+│   │   └── patient_102/
+│   │       ├── clinical_notes.txt
+│   │       └── ct_scan.png
+│   ├── expected_outputs/
+│   │   ├── patient_101.json
+│   │   └── patient_102.json
+├── src/
+│   ├── __init__.py
+│   ├── data_pipeline/
+│   │   ├── __init__.py
+│   │   ├── data_loader.py
+│   │   ├── preprocessing.py
+│   │   └── fusion_dataset.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── visual_encoder.py
+│   │   ├── text_encoder.py
+│   │   ├── multimodal_transformer.py
+│   │   └── trainer.py
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── metrics.py
+│   │   └── explainability.py
+│   ├── ui/
+│   │   ├── __init__.py
+│   │   ├── app.py
+│   │   └── templates/
+│   │       └── index.html
+├── notebooks/
+│   ├── data_exploration.ipynb
+│   ├── model_training_demo.ipynb
+├── tests/
+│   └── test_model_performance.py
+├── requirements.txt
+├── README.md
+└── LICENSE

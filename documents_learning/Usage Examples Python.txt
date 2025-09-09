@@ -1,0 +1,8 @@
+# Example 1: Command-line inference
+python src/ui/app.py --mode=inference --image_path=data/sample_data/patient_101/chest_xray.png --text_path=data/sample_data/patient_101/clinical_notes.txt
+
+# Example 2: Training a new model (from the root directory)
+python -m src.models.trainer --data_path=data/processed/ --epochs=10 --batch_size=8
+
+# Example 3: Launching the web UI
+python src/ui/app.py --mode=web_ui

@@ -1,0 +1,6 @@
+{
+  "case_id": "patient_102",
+  "expected_diagnosis": "Post-surgical complication or Hernia",
+  "expected_summary": "The patient's acute lower right quadrant pain, coupled with a recent appendectomy history, suggests a potential post-surgical complication such as an abscess or an incisional hernia. The CT scan is crucial for identifying any internal abnormalities not visible on a standard physical exam.",
+  "justification_keywords": ["abdominal pain", "lower right quadrant", "nausea", "appendectomy history", "abdominal guarding", "CT scan findings"]
+}
